@@ -1,0 +1,7 @@
+difficulty: hard
+modalities: [text, image, audio, document]
+l1: small_biz_docs
+l2: application_packet_reconciliation
+task_type: multimodal_reconciliation
+required_apis: [gmail, google-drive, plaid, google-calendar]
+distractor_apis: [outlook, dropbox, docusign, microsoft-teams, twilio]

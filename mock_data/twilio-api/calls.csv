@@ -1,0 +1,4 @@
+sid,from_number,to_number,status,direction,duration,price,price_unit,answered_by,start_time,end_time,date_created
+CA1,+19375550700,+19375550148,completed,inbound,48,-0.013,USD,human,2026-10-11T09:05:00Z,2026-10-11T09:05:48Z,2026-10-11T09:05:00Z
+CA2,+19375550134,+19375550148,completed,inbound,312,-0.013,USD,human,2026-10-07T17:10:00Z,2026-10-07T17:15:12Z,2026-10-07T17:10:00Z
+CA3,+18005551212,+19375550148,completed,inbound,22,-0.013,USD,machine_start,2026-10-05T13:01:00Z,2026-10-05T13:01:22Z,2026-10-05T13:01:00Z

@@ -1,0 +1,2 @@
+sid,phone_number,friendly_name,iso_country,sms_enabled,voice_enabled,mms_enabled,capabilities_fax,date_created
+PN1,+19375550148,Courtney mobile,US,true,true,true,false,2023-05-01T10:00:00Z

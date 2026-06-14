@@ -1,0 +1,7 @@
+id,subject,organizer_name,organizer_address,location,start_date,end_date,is_all_day,is_online,attendees
+oe-1,Compliance training window,Compliance,compliance@lakeviewmedicalcenter.org,Online,2026-09-21T00:00:00Z,2026-09-28T00:00:00Z,true,true,staff
+oe-2,Flu shot clinic,Employee Health,emphealth@lakeviewmedicalcenter.org,Lobby,2026-09-24T09:00:00Z,2026-09-24T15:00:00Z,false,false,staff
+oe-3,Med-surg in-service,Education,education@lakeviewmedicalcenter.org,Conf A,2026-09-23T14:00:00Z,2026-09-23T15:00:00Z,false,false,unit
+oe-4,Benefits Q&A,Benefits,benefits@lakeviewmedicalcenter.org,Online,2026-09-19T12:00:00Z,2026-09-19T13:00:00Z,false,true,staff
+oe-5,Staff appreciation lunch,HR,hr@lakeviewmedicalcenter.org,Cafe,2026-09-12T11:30:00Z,2026-09-12T13:00:00Z,false,false,staff
+oe-6,Fire safety walkthrough,Facilities,facilities@lakeviewmedicalcenter.org,Unit,2026-09-08T10:00:00Z,2026-09-08T10:30:00Z,false,false,unit

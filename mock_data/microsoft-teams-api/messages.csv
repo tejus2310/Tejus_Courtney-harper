@@ -1,0 +1,9 @@
+id,channel_id,team_id,from_user_id,from_display_name,content,content_type,importance,created_date
+tm-1,ch-1,team-1,u1,Denise Holt,Welcome to the new grads starting this month.,text,normal,2026-09-02T09:00:00Z
+tm-2,ch-2,team-1,u3,Scheduler,Next schedule posts in two weeks.,text,normal,2026-09-05T09:00:00Z
+tm-3,ch-1,team-1,u2,Natasha Okonkwo,Coffee in the cafe after handoff?,text,normal,2026-09-06T19:30:00Z
+tm-4,ch-3,team-2,u4,Education,New module posted for the quarter.,text,normal,2026-09-10T10:00:00Z
+tm-5,ch-2,team-1,u1,Denise Holt,Float pool coverage confirmed for the weekend.,text,normal,2026-09-12T08:00:00Z
+tm-6,ch-1,team-1,u3,Materials,Supply order arrives Thursday.,text,normal,2026-09-15T11:00:00Z
+tm-7,ch-1,team-1,u2,Natasha Okonkwo,Anyone swapping next Tuesday?,text,normal,2026-09-18T20:00:00Z
+tm-8,ch-2,team-1,u1,Denise Holt,Reminder to approve timecards.,text,normal,2026-09-26T15:00:00Z

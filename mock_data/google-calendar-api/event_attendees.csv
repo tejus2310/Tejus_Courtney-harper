@@ -1,0 +1,11 @@
+event_id,email,display_name,response_status,optional,organizer
+ev-301,denise.holt@lakeviewmedicalcenter.org,Denise Holt,accepted,false,true
+ev-301,courtney.harper@Finthesiss.ai,Courtney Harper,accepted,false,false
+ev-306,denise.holt@lakeviewmedicalcenter.org,Denise Holt,accepted,false,true
+ev-315,denise.holt@lakeviewmedicalcenter.org,Denise Holt,accepted,false,true
+ev-315,courtney.harper@Finthesiss.ai,Courtney Harper,accepted,false,false
+ev-308,courtney.harper@Finthesiss.ai,Courtney Harper,accepted,false,true
+ev-309,courtney.harper@Finthesiss.ai,Courtney Harper,accepted,false,true
+ev-311,courtney.harper@Finthesiss.ai,Courtney Harper,accepted,false,true
+ev-312,linda.brennan.oh@gmail.com,Linda Brennan,accepted,false,true
+ev-315,adam.coretti.oh@gmail.com,Adam Coretti,accepted,false,false

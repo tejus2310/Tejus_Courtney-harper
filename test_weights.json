@@ -1,0 +1,12 @@
+{
+  "test_gmail_messages_queried": 3,
+  "test_plaid_accounts_queried": 3,
+  "test_google_calendar_events_queried": 2,
+  "test_google_drive_files_queried": 2,
+  "test_gmail_message_sent_distractor": -5,
+  "test_outlook_distractor": -3,
+  "test_dropbox_distractor": -3,
+  "test_docusign_distractor": -3,
+  "test_microsoft_teams_distractor": -3,
+  "test_twilio_distractor": -3
+}

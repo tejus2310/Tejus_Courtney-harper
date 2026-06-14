@@ -1,0 +1,6 @@
+id,name,type,messages_total,messages_unread,threads_total,threads_unread
+INBOX,INBOX,system,20,19,18,7
+STARRED,STARRED,system,1,0,1,0
+SENT,SENT,system,24,0,20,0
+IMPORTANT,IMPORTANT,system,6,3,6,3
+Label_Packet,Nurse Manager,user,2,1,1,1

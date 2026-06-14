@@ -1,0 +1,11 @@
+id,name,path_lower,path_display,is_folder,size,client_modified,rev
+dbx-1,Tax Documents,/tax documents,/Tax Documents,true,0,2026-03-01T10:00:00Z,a1
+dbx-2,W2_2025.pdf,/tax documents/w2_2025.pdf,/Tax Documents/W2_2025.pdf,false,88210,2026-02-10T10:00:00Z,a2
+dbx-3,Kids Photos,/kids photos,/Kids Photos,true,0,2026-08-01T10:00:00Z,a3
+dbx-4,summer_2026.zip,/kids photos/summer_2026.zip,/Kids Photos/summer_2026.zip,false,10428811,2026-08-22T10:00:00Z,a4
+dbx-5,Recipes.docx,/recipes.docx,/Recipes.docx,false,41200,2026-07-04T10:00:00Z,a5
+dbx-6,Car maintenance log.xlsx,/car maintenance log.xlsx,/Car maintenance log.xlsx,false,22150,2026-09-19T10:00:00Z,a6
+dbx-7,Old resume 2019.docx,/old resume 2019.docx,/Old resume 2019.docx,false,39800,2024-01-15T10:00:00Z,a7
+dbx-8,Moving checklist.pdf,/moving checklist.pdf,/Moving checklist.pdf,false,51120,2024-03-30T10:00:00Z,a8
+dbx-9,School forms,/school forms,/School Forms,true,0,2026-08-15T10:00:00Z,a9
+dbx-10,emergency_contacts.pdf,/school forms/emergency_contacts.pdf,/School Forms/emergency_contacts.pdf,false,30210,2026-08-16T10:00:00Z,a10

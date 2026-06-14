@@ -1,0 +1,11 @@
+id,subject,from_name,from_address,to_name,to_address,body_preview,content_type,is_read,importance,received_date
+om-1,Benefits open enrollment reminder,Lakeview Benefits,benefits@lakeviewmedicalcenter.org,Courtney Harper,charper@lakeviewmedicalcenter.org,Open enrollment runs through November. Review your elections.,text,false,normal,2026-09-19T13:00:00Z
+om-2,CE credits: med-surg refresher,Education Office,education@lakeviewmedicalcenter.org,Courtney Harper,charper@lakeviewmedicalcenter.org,New continuing-education modules are posted for the quarter.,text,true,normal,2026-09-23T09:30:00Z
+om-3,Unit huddle notes,Denise Holt,denise.holt@lakeviewmedicalcenter.org,Med-Surg,unit@lakeviewmedicalcenter.org,"Notes from Monday huddle: staffing, supply order, float pool.",text,true,normal,2026-09-29T08:05:00Z
+om-4,Parking permit renewal,Facilities,facilities@lakeviewmedicalcenter.org,Staff,staff@lakeviewmedicalcenter.org,Annual staff parking permits renew in December.,text,true,low,2026-09-15T16:00:00Z
+om-5,Flu shot clinic schedule,Employee Health,emphealth@lakeviewmedicalcenter.org,Staff,staff@lakeviewmedicalcenter.org,Staff flu clinic dates posted for late September.,text,true,normal,2026-09-11T10:00:00Z
+om-6,Cafeteria menu update,Nutrition,nutrition@lakeviewmedicalcenter.org,Staff,staff@lakeviewmedicalcenter.org,New fall menu items in the cafe.,text,true,low,2026-09-09T11:20:00Z
+om-7,Timekeeping reminder,Payroll,payroll@lakeviewmedicalcenter.org,Staff,staff@lakeviewmedicalcenter.org,Approve your timecards by end of pay period.,text,true,normal,2026-09-26T15:00:00Z
+om-8,Charge nurse sync moved,Denise Holt,denise.holt@lakeviewmedicalcenter.org,Courtney Harper,charper@lakeviewmedicalcenter.org,Let's push our monthly sync to later in the month.,text,true,normal,2026-09-30T17:10:00Z
+om-9,Annual compliance training due,Compliance,compliance@lakeviewmedicalcenter.org,Staff,staff@lakeviewmedicalcenter.org,Complete your annual compliance modules.,text,false,high,2026-09-21T08:00:00Z
+om-10,Supply closet reorg,Materials Mgmt,materials@lakeviewmedicalcenter.org,Med-Surg,unit@lakeviewmedicalcenter.org,Closet reorganized; new bin labels.,text,true,low,2026-09-13T12:00:00Z

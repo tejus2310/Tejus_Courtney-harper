@@ -1,0 +1,9 @@
+sid,from_number,to_number,body,status,direction,num_segments,price,price_unit,error_code,date_sent,date_created
+SM1,+19375550500,+19375550148,Van Buren auto-alert: no school Oct 9 (teacher in-service).,delivered,inbound,1,-0.0075,USD,,2026-09-30T12:00:00Z,2026-09-30T12:00:00Z
+SM2,+18005551212,+19375550148,Kroger Pharmacy: your refill is ready.,delivered,inbound,1,-0.0075,USD,,2026-10-05T13:00:00Z,2026-10-05T13:00:00Z
+SM3,+19375550500,+19375550148,Van Buren: picture day is Oct 14.,delivered,inbound,1,-0.0075,USD,,2026-10-01T08:00:00Z,2026-10-01T08:00:00Z
+SM4,+19375559000,+19375550148,Flip City Gym: fall session payment received.,delivered,inbound,1,-0.0075,USD,,2026-10-05T16:00:00Z,2026-10-05T16:00:00Z
+SM5,+18005550000,+19375550148,Lakeview shift-swap board: 1 open day shift next week.,delivered,inbound,1,-0.0075,USD,,2026-10-06T07:00:00Z,2026-10-06T07:00:00Z
+SM6,+19375550700,+19375550148,Patel Family Medicine: appointment reminder Oct 27.,delivered,inbound,1,-0.0075,USD,,2026-10-11T09:00:00Z,2026-10-11T09:00:00Z
+SM7,+18005551212,+19375550148,Kroger Pharmacy: pickup within 7 days.,delivered,inbound,1,-0.0075,USD,,2026-10-08T13:00:00Z,2026-10-08T13:00:00Z
+SM8,+19375550500,+19375550148,Van Buren: fall conferences sign-up open.,delivered,inbound,1,-0.0075,USD,,2026-10-02T08:00:00Z,2026-10-02T08:00:00Z

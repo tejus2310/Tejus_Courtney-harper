@@ -1,0 +1,53 @@
+{
+  "owners": {
+    "acc_chk_001": [
+      {
+        "names": [
+          "Courtney Harper"
+        ],
+        "emails": [
+          {
+            "data": "courtney.harper@Finthesiss.ai",
+            "primary": true,
+            "type": "primary"
+          }
+        ],
+        "phone_numbers": [
+          {
+            "data": "+19375550148",
+            "primary": true,
+            "type": "mobile"
+          }
+        ],
+        "addresses": [
+          {
+            "data": {
+              "street": "1042 Maplecrest Dr",
+              "city": "Kettering",
+              "region": "OH",
+              "postal_code": "45420",
+              "country": "US"
+            },
+            "primary": true
+          }
+        ]
+      }
+    ],
+    "acc_sav_002": [
+      {
+        "names": [
+          "Courtney Harper"
+        ],
+        "emails": [
+          {
+            "data": "courtney.harper@Finthesiss.ai",
+            "primary": true,
+            "type": "primary"
+          }
+        ],
+        "phone_numbers": [],
+        "addresses": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "item": {
+    "item_id": "item_53b_kettering",
+    "institution_id": "ins_fifththird",
+    "webhook": "https://example.com/plaid/webhook",
+    "available_products": [
+      "balance",
+      "identity"
+    ],
+    "billed_products": [
+      "transactions",
+      "auth"
+    ],
+    "consent_expiration_time": null,
+    "update_type": "background"
+  },
+  "institution": {
+    "institution_id": "ins_fifththird",
+    "name": "Fifth Third Bank",
+    "products": [
+      "transactions",
+      "auth",
+      "balance",
+      "identity"
+    ],
+    "country_codes": [
+      "US"
+    ],
+    "url": "https://www.53.com",
+    "primary_color": "#0033a0",
+    "routing_numbers": [
+      "042000314"
+    ]
+  }
+}

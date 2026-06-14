@@ -1,0 +1,25 @@
+transaction_id,account_id,amount,iso_currency_code,date,name,merchant_name,category,pending,payment_channel
+txn-9001,acc_chk_001,-612.40,USD,2026-10-08,Kettering Auto & Tire repair,Kettering Auto & Tire,Service,false,in store
+txn-9002,acc_chk_001,-1350.00,USD,2026-10-01,Kettering Ridge Apartments rent,Kettering Ridge Apartments,Rent,false,in store
+txn-9003,acc_chk_001,-285.00,USD,2026-10-02,Honda auto loan payment,Fifth Third Auto,Loan Payment,false,online
+txn-9004,acc_chk_001,-110.00,USD,2026-10-02,GEICO auto insurance,GEICO,Insurance,false,in store
+txn-9005,acc_chk_001,-98.50,USD,2026-10-03,Verizon Wireless,Verizon,Telecom,false,in store
+txn-9006,acc_chk_001,-180.00,USD,2026-10-03,Lakeview health premium,Lakeview Medical,Health,false,in store
+txn-9007,acc_chk_001,-86.42,USD,2026-10-04,Kroger groceries,Kroger,Groceries,false,in store
+txn-9008,acc_chk_001,-41.18,USD,2026-10-05,Speedway fuel,Speedway,Gas,false,in store
+txn-9009,acc_chk_001,-214.73,USD,2026-10-04,Target,Target,Shopping,false,in store
+txn-9010,acc_chk_001,-38.00,USD,2026-10-01,Netflix Disney Spotify,Streaming,Subscriptions,false,in store
+txn-9011,acc_chk_001,-52.60,USD,2026-10-06,El Meson dinner,El Meson,Dining,false,in store
+txn-9012,acc_chk_001,-110.00,USD,2026-10-05,Flip City Gymnastics,Flip City,Kids Activities,false,in store
+txn-9013,acc_chk_001,-160.00,USD,2026-10-02,After-school care,Kettering Schools,Childcare,false,in store
+txn-9014,acc_chk_001,2300.00,USD,2026-10-01,Lakeview Medical payroll,Lakeview Medical,Payroll,false,online
+txn-9015,acc_chk_001,2300.00,USD,2026-09-17,Lakeview Medical payroll,Lakeview Medical,Payroll,false,online
+txn-9016,acc_chk_001,500.00,USD,2026-10-03,Child support deposit,G Harper,Transfer,false,in store
+txn-9017,acc_chk_001,-72.40,USD,2026-10-07,Kroger groceries,Kroger,Groceries,false,in store
+txn-9018,acc_chk_001,-20.00,USD,2026-10-06,State Farm renters,State Farm,Insurance,false,in store
+txn-9019,acc_chk_001,-9.75,USD,2026-10-08,Panera,Panera,Dining,false,in store
+txn-9020,acc_chk_001,-33.10,USD,2026-10-09,Speedway fuel,Speedway,Gas,false,in store
+txn-9021,acc_chk_001,-150.00,USD,2026-10-05,Fifth Third Visa payment,Fifth Third,Card Payment,false,online
+txn-9022,acc_crd_003,-48.90,USD,2026-10-04,Amazon,Amazon,Shopping,false,online
+txn-9023,acc_crd_003,-26.50,USD,2026-10-06,Kroger Fuel,Kroger,Gas,false,online
+txn-9024,acc_crd_003,-15.99,USD,2026-10-07,Kindle book,Amazon,Books,false,online

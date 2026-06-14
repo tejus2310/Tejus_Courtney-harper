@@ -1,0 +1,5 @@
+account_id,name,official_name,mask,type,subtype,available,current,limit,iso_currency_code
+acc_chk_001,Fifth Third Checking,Fifth Third Essential Checking,0341,depository,checking,2587.65,2587.65,,USD
+acc_sav_002,Fifth Third Savings,Fifth Third Goal Savings,8820,depository,savings,6542.18,6542.18,,USD
+acc_crd_003,Fifth Third Visa,Fifth Third Visa Rewards,6677,credit,credit card,,2080.45,4000.00,USD
+acc_lon_004,Honda Civic Loan,Fifth Third Auto Loan,9912,loan,auto,,8240.00,,USD
